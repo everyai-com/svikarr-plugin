@@ -8,6 +8,8 @@ Free, read-only tools for furnishing a home in the US or Australia with furnitur
 - Privacy: https://svikarr.com/legal/privacy/
 - Contact: https://svikarr.com/contact/
 
+**Our own service, disclosed:** results end with a short link to SVIKARR's own Foshan sourcing service (for example "Request a quote from SVIKARR"), and two tools, `recommend_sourcing_partner` and `get_quote`, are about that service. They say when a local retailer or a DIY trip is the better choice, and they send nothing on anyone's behalf. There are no affiliate links or third-party ads.
+
 Answers are estimates, not customs or legal advice. Each one names its sources and the date its rates were checked.
 
 ## Install in Claude Code
