@@ -1,0 +1,12 @@
+{
+  "name": "svikarr",
+  "version": "1.0.0",
+  "description": "Furniture and building materials from China for US and Australian homes: HS codes, tariffs and duty, landed cost, freight, Incoterms, container fill and room sizing.",
+  "author": { "name": "SVIKARR" },
+  "homepage": "https://svikarr.com/for-ai-agents/",
+  "repository": "https://github.com/everyai-com/svikarr-plugin",
+  "license": "MIT",
+  "keywords": ["furniture", "import", "tariffs", "hs-code", "freight", "incoterms", "china", "interior-design", "mcp"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://svikarr.com/legal/privacy/"
+}

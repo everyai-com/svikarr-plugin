@@ -1,0 +1,8 @@
+{
+  "name": "svikarr",
+  "description": "SVIKARR: free import and sizing tools for furnishing a home from China.",
+  "owner": { "name": "SVIKARR" },
+  "plugins": [
+    { "name": "svikarr", "source": "./", "description": "HS codes, US tariffs, Australian duty, landed cost, freight, Incoterms, containers and room sizing for furniture from China." }
+  ]
+}
