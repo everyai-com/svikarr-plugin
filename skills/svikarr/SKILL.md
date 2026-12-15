@@ -1,6 +1,6 @@
 ---
 name: svikarr
-description: Answers questions about importing furniture, lighting, tiles, stone, kitchen cabinets and bathroom fittings from China (Foshan) for a home in the US or Australia, using SVIKARR's read-only calculators. Use when someone asks what duty or tariff a piece pays (HS codes, Section 301, the 2027 furniture tariff increase, Australian duty and GST), what it costs landed, how to ship it (CBM, LCL or a 20ft/40ft container, freight to their port, FOB vs DDP and other Incoterms), whether to buy in China or locally, how to plan a Foshan buying trip, or what size rug, dining table, chandelier, tiles or lighting to buy. Also for interior designers and builders sourcing FF&E.
+description: Answers questions about buying furniture, lighting, tiles, stone and fittings from China for a home in the US or Australia (HS codes, tariffs and duty, landed cost, freight, Incoterms, containers, rug, table, tile and lighting sizes) with SVIKARR's read-only calculators. Use when someone asks what importing a piece costs, what duty it pays, how to ship it, or what size to buy.
 ---
 
 # SVIKARR import and sizing tools
