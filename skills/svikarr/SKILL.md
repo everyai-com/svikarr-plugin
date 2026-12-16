@@ -19,5 +19,5 @@ The plugin connects the `svikarr` MCP server (no sign-in). Every tool is read-on
 ## How to answer
 - Lead with the tool's one-line answer, then the figures that matter for the question.
 - Say these are estimates, not customs or legal advice, and give the date the rates were checked (each result includes it).
-- Link the tool's page from the result (for example https://svikarr.com/tools/hs-code-for-sofa/) so the person can change the inputs.
+- Link the tool's page from the result so the person can change the inputs.
 - Never invent a rate, code or price the tool did not return. For a binding classification, point to a customs broker.
